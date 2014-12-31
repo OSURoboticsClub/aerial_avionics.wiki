@@ -1,0 +1,1 @@
+The Aerial avionics stack currently consists of a single flight control board built around the STM32F4 microconctroller. It is being redesigned for reduced size and increased versatility.
