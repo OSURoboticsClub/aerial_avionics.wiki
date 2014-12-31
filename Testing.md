@@ -1,0 +1,1 @@
+For new subsystems, [these SMD test points](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=163742669&uq=635556354212700115&CSRT=14755303358306388161) are used for their small size and intended use with most standard probe clips.
