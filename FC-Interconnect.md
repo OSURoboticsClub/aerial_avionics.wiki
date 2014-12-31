@@ -1,0 +1,1 @@
+[Molex MicroLatch connectors](http://www.molex.com/catalog/web_catalog/pdfs/B.pdf) used for external connectors.
