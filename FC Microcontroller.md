@@ -3,3 +3,15 @@
 Oscillator
 ----------
 ST's [AN2867 oscillator design guide](http://www.st.com/web/en/resource/technical/document/application_note/CD00221665.pdf) was used as reference.
+
+### Gain Margin
+
+STM32F4 oscillator transconductance g<sub>m</sub> is 5 mA/V.
+
+[Cardinal CX532 series](http://www.cardinalxtal.com/uploads/files/cx532a.pdf) crystal claims a max shunt capacitance of 7 pF. Digi-Key stocks the [CX532Z-A2B3C5-70-8.0D18](http://www.digikey.com/product-detail/en/CX532Z-A2B3C5-70-8.0D18/370-1169-1-ND/3749186) - 8 MHz, 18 pF load caps, -40 to 85 deg C operating temp!
+
+Per AN2867, g<sub>mcrit</sub> = 4 x 150 x (2 x pi x 8e6)^2 * (7e-12 + 18e-12)^2 = 9.4748e-4, so g<sub>margin</sub> = 5 / g<sub>mcrit</sub> = 5277.1, which is very good.
+
+### Drive Level
+
+Assuming it's safe until it breaks.
