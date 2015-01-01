@@ -1,1 +1,1 @@
-Ungour all polygons: `ripup @;`
+Unpour all polygons: `ripup @;`
