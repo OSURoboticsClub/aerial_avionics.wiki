@@ -14,4 +14,4 @@ Per AN2867, g<sub>mcrit</sub> = 4 x 150 x (2 x pi x 8e6)^2 * (7e-12 + 18e-12)^2 
 
 ### Drive Level
 
-Assuming it's safe until it breaks.
+Lazy, so will assume it's safe unless it breaks.
