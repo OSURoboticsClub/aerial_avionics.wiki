@@ -9,5 +9,5 @@ General
   * [Testing](Testing)
 
 Design
-  * [EAGLE Cheat Sheet](EAGLE Cheat Sheet
+  * [EAGLE Cheat Sheet](EAGLE Cheat Sheet)
   * [Dimensions](Design Dimensions)
