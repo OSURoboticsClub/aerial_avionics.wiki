@@ -1,4 +1,5 @@
 [Flight Controller](Flight Controller)
+  * [Power](FC Power)
   * [Microcontroller](FC Microcontroller)
 
 [Motor Controller](Motor Controller)
