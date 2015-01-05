@@ -4,6 +4,9 @@
 
 [Motor Controller](Motor Controller)
 
+Sensors
+  * [GPS](GPS)
+
 General
   * [Interconnects](Interconnects)
   * [Testing](Testing)
