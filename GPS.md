@@ -1,0 +1,1 @@
+We use the uBlox NEO-7M GPS, chosen based on [UKHAS's guide](http://ukhas.org.uk/guides:gps_modules).
