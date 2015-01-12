@@ -1,0 +1,1 @@
+Follow DFRobot's guide [here](http://www.dfrobot.com/community/?p=2470).
