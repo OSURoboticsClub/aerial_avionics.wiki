@@ -15,3 +15,8 @@ Per AN2867, g<sub>mcrit</sub> = 4 x 150 x (2 x pi x 8e6)^2 * (7e-12 + 18e-12)^2 
 ### Drive Level
 
 Lazy, so will assume it's safe unless it breaks.
+
+
+USB
+---
+Fairchild's [AN-5052](https://www.fairchildsemi.com/application-notes/AN/AN-5052.pdf) and Silabs' [AN-0046](http://www.silabs.com/Support%20Documents/TechnicalDocs/AN0046.pdf) appnotes were used as reference. v3.9, a two-layer board, will be manufactured at 0.8mm (31mil) board thickness, driving the 24/6 USB trace width/spacing dimensions.
