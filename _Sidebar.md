@@ -2,7 +2,7 @@
   * [Power](FC Power)
   * [Microcontroller](FC Microcontroller)
 
-[Motor Controller](Motor Controller)
+Motor Controller
 
 Sensors
   * [GPS](GPS)
