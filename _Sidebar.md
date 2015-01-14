@@ -14,6 +14,7 @@ General
 Design
   * [EAGLE Cheat Sheet](EAGLE Cheat Sheet)
   * [Dimensions](Design Dimensions)
+  * [Gripes](EAGLE Gripes)
 
 Fabrication
   * [EAGLE Gerber export](EAGLE Gerber export)
