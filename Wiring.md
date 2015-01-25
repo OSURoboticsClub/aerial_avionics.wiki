@@ -1,0 +1,1 @@
+16 AWG for ESC power, 18 AWG for the three-phase wires. 12 AWG for battery?
