@@ -7,6 +7,9 @@ Motor Controller
 Sensors
   * [GPS](GPS)
 
+Power
+  * [Wiring](Wiring)
+
 General
   * [Interconnects](Interconnects)
   * [Testing](Testing)
