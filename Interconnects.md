@@ -11,4 +11,4 @@ I've been looking around for an alternative connector that is even more compact 
   * [Micro-Latch](http://molex.com/molex/products/family?key=microlatch): Cheap, can be placed side-by-side, but friction-lock made worse by the fact it is only partially shrouded (thus cheap).
 
 
-[Molex MicroLatch connectors](http://www.molex.com/catalog/web_catalog/pdfs/B.pdf) used for external connectors.
+Nevertheless, Micro-Latch was chosen for v3.9.
