@@ -1,4 +1,6 @@
-[Avionics v4.0](V4.0)
+*NEW*: [Avionics v4.0](V4.0)
+
+---
 
 [Flight Controller](Flight Controller)
   * [Power](FC Power)
