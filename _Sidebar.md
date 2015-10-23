@@ -1,4 +1,6 @@
-*NEW*: [Avionics v4.0](V4.0)
+**Active**:
+
+[Avionics v4.0](V4.0)
 
 ---
 
